@@ -3,6 +3,3 @@
 /it-hardware     /   301!
 /it-hardware/*   /   301!
 
-# The About page is being rewritten for BRAVION FLOORS; until then it points to the About section of the home page.
-/about     /#about   302!
-/about/*   /#about   302!
