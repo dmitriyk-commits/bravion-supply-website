@@ -1,0 +1,8 @@
+# IT Hardware is paused (Dec 2026). Pages are kept in the repo and in branch archive/it-hardware-2026-12.
+# To bring it back: delete the two /it-hardware lines below and restore the menu links.
+/it-hardware     /   301!
+/it-hardware/*   /   301!
+
+# The About page is being rewritten for BRAVION FLOORS; until then it points to the About section of the home page.
+/about     /#about   302!
+/about/*   /#about   302!
