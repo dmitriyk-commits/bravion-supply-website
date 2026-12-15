@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Barlow, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Barlow, Arial, sans-serif">
 <defs><pattern id="grain" width="40" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 Q10 1 20 4 T40 4" stroke="#a37c52" stroke-width="1" fill="none" opacity=".55"/></pattern></defs>
-<rect width="900" height="520" fill="#fff"/>
-<polygon points="40,125 340,125 510,55 210,55" fill="#eef3fa" stroke="#55606d"/>
-<polygon points="40,125 340,125 340,129 40,129" fill="#c9d6e8" stroke="#55606d"/>
-<polygon points="340,125 510,55 510,59 340,129" fill="#c9d6e8" stroke="#55606d"/>
-<polygon points="40,207 340,207 510,137 210,137" fill="#dfe9f5" stroke="#55606d"/>
-<polygon points="40,207 340,207 340,212 40,212" fill="#b9c9de" stroke="#55606d"/>
-<polygon points="340,207 510,137 510,142 340,212" fill="#b9c9de" stroke="#55606d"/>
-<polygon points="40,289 340,289 510,219 210,219" fill="#d9b88f" stroke="#55606d"/>
-<polygon points="40,289 340,289 510,219 210,219" fill="url(#grain)"/>
-<polygon points="40,289 340,289 340,294 40,294" fill="#b08a5e" stroke="#55606d"/>
-<polygon points="340,289 510,219 510,224 340,294" fill="#b08a5e" stroke="#55606d"/>
-<polygon points="40,371 340,371 510,301 210,301" fill="#9aa3ad" stroke="#55606d"/>
-<polygon points="40,371 340,371 340,395 40,395" fill="#7b848f" stroke="#55606d"/>
-<polygon points="340,371 510,301 510,325 340,395" fill="#7b848f" stroke="#55606d"/>
-<polygon points="40,453 340,453 510,383 210,383" fill="#3c4a5c" stroke="#55606d"/>
-<polygon points="40,453 340,453 340,462 40,462" fill="#2a3646" stroke="#55606d"/>
-<polygon points="340,453 510,383 510,392 340,462" fill="#2a3646" stroke="#55606d"/>
-<polyline points="429.0,92.0 590,80 610,80" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="92.0" r="3.5" fill="#2a5ba8"/>
-<text x="620" y="84" font-size="19" font-weight="700" fill="#0b1527">UV coating</text><text x="620" y="106" font-size="15" fill="#6d7f95">Scratch and stain resistance</text>
-<polyline points="429.0,174.5 590,162 610,162" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="174.5" r="3.5" fill="#2a5ba8"/>
-<text x="620" y="166" font-size="19" font-weight="700" fill="#0b1527">12 mil wear layer (0.3 mm)</text><text x="620" y="188" font-size="15" fill="#6d7f95">Clear protective top layer</text>
-<polyline points="429.0,256.5 590,244 610,244" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="256.5" r="3.5" fill="#2a5ba8"/>
-<text x="620" y="248" font-size="19" font-weight="700" fill="#0b1527">Decor film</text><text x="620" y="270" font-size="15" fill="#6d7f95">Embossed-in-register oak grain</text>
-<polyline points="429.0,348.0 590,326 610,326" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="348.0" r="3.5" fill="#2a5ba8"/>
-<text x="620" y="330" font-size="19" font-weight="700" fill="#0b1527">4.0 mm SPC rigid core</text><text x="620" y="352" font-size="15" fill="#6d7f95">Limestone + PVC, 100% waterproof</text>
-<polyline points="429.0,422.5 590,408 610,408" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="422.5" r="3.5" fill="#2a5ba8"/>
-<text x="620" y="412" font-size="19" font-weight="700" fill="#0b1527">1.0 mm IXPE pad, attached</text><text x="620" y="434" font-size="15" fill="#6d7f95">Quieter, softer underfoot</text>
-<text x="40" y="498" font-size="15" fill="#6d7f95">Total thickness 5.0 mm · 7 in × 48 in plank · Unilin click on all four sides</text></svg>
+<rect width="900" height="640" fill="#fff"/>
+<polygon points="40,110 340,110 510,40 210,40" fill="#eef3fa" stroke="#55606d"/>
+<polygon points="40,110 340,110 340,114 40,114" fill="#c9d6e8" stroke="#55606d"/>
+<polygon points="340,110 510,40 510,44 340,114" fill="#c9d6e8" stroke="#55606d"/>
+<polygon points="40,209 340,209 510,139 210,139" fill="#dfe9f5" stroke="#55606d"/>
+<polygon points="40,209 340,209 340,214 40,214" fill="#b9c9de" stroke="#55606d"/>
+<polygon points="340,209 510,139 510,144 340,214" fill="#b9c9de" stroke="#55606d"/>
+<polygon points="40,309 340,309 510,239 210,239" fill="#d9b88f" stroke="#55606d"/>
+<polygon points="40,309 340,309 510,239 210,239" fill="url(#grain)"/>
+<polygon points="40,309 340,309 340,314 40,314" fill="#b08a5e" stroke="#55606d"/>
+<polygon points="340,309 510,239 510,244 340,314" fill="#b08a5e" stroke="#55606d"/>
+<polygon points="40,409 340,409 510,339 210,339" fill="#9aa3ad" stroke="#55606d"/>
+<polygon points="40,409 340,409 340,433 40,433" fill="#7b848f" stroke="#55606d"/>
+<polygon points="340,409 510,339 510,363 340,433" fill="#7b848f" stroke="#55606d"/>
+<polygon points="40,528 340,528 510,458 210,458" fill="#3c4a5c" stroke="#55606d"/>
+<polygon points="40,528 340,528 340,537 40,537" fill="#2a3646" stroke="#55606d"/>
+<polygon points="340,528 510,458 510,467 340,537" fill="#2a3646" stroke="#55606d"/>
+<polyline points="429.0,77.0 590,70 610,70" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="77.0" r="3.5" fill="#2a5ba8"/>
+<text x="620" y="74" font-size="19" font-weight="700" fill="#0b1527">UV coating</text><text x="620" y="96" font-size="15" fill="#6d7f95">Scratch and stain resistance</text>
+<polyline points="429.0,176.5 590,182 610,182" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="176.5" r="3.5" fill="#2a5ba8"/>
+<text x="620" y="186" font-size="19" font-weight="700" fill="#0b1527">12 mil wear layer (0.3 mm)</text><text x="620" y="208" font-size="15" fill="#6d7f95">Clear protective top layer</text>
+<polyline points="429.0,276.5 590,294 610,294" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="276.5" r="3.5" fill="#2a5ba8"/>
+<text x="620" y="298" font-size="19" font-weight="700" fill="#0b1527">Decor film</text><text x="620" y="320" font-size="15" fill="#6d7f95">Embossed-in-register oak grain</text>
+<polyline points="429.0,386.0 590,406 610,406" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="386.0" r="3.5" fill="#2a5ba8"/>
+<text x="620" y="410" font-size="19" font-weight="700" fill="#0b1527">4.0 mm SPC rigid core</text><text x="620" y="432" font-size="15" fill="#6d7f95">Limestone + PVC, 100% waterproof</text>
+<polyline points="429.0,497.5 590,518 610,518" fill="none" stroke="#2a5ba8" stroke-width="1.3"/><circle cx="429.0" cy="497.5" r="3.5" fill="#2a5ba8"/>
+<text x="620" y="522" font-size="19" font-weight="700" fill="#0b1527">1.0 mm IXPE pad, attached</text><text x="620" y="544" font-size="15" fill="#6d7f95">Quieter, softer underfoot</text>
+<text x="40" y="622" font-size="15" fill="#6d7f95">Total thickness 5.0 mm · 7 in × 48 in plank · Unilin click on all four sides</text></svg>
